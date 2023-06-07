@@ -1,24 +1,19 @@
-# The Joy of Painting ALPHA
-This mod allows you to create paintings which can be sold or displayed in frames.
+# The Joy of Painting Morrowind
+This mod allows you to create sketches and paintings which can be sold or displayed in frames.
 
 ## Requirements ##
 
 ### Morrowind Install Location
-Morrowind **must be installed outside of `Program Files/`**. Windows locks down permissions on software installed in that folder and this causes issues with a number of mods and mod organisers, so it's good practice to avoid installing Morrowind there anyway, but for Joy of Painting this is an absolute must. Joy of Painting reads, edits and writes image files in your `Data Files/Textures` folder and can not do so if Morrowind is installed in `Program Files/`.
+❗❗❗❗**MORROWIND MUST BE INSTALLED OUTSIDE OF PROGRAM FILES**❗❗❗❗
 
-### Joy of Painting
-See the release history here: https://github.com/jhaakma/joy-of-painting/releases
-
-- Download the latest version directly using this link https://github.com/jhaakma/joy-of-painting/releases/latest/download/JoyOfPainting.7z
+Windows locks down permissions on software installed in that folder and this causes issues with a number of mods and mod organisers, so it's good practice to avoid installing Morrowind there anyway, but for Joy of Painting this is an absolute must. Joy of Painting reads, edits and writes image files in your `Data Files/Textures` folder and can not do so if Morrowind is installed in `Program Files/`.
 
 ### ImageMagick
-ImageMagick is an image editing tool, and it must be installed on your machine so it can be used by this mod.
-
+ImageMagick is an image editing tool, and it must be manually installed on your machine so it can be used by this mod.
 - Download and run the latest .exe from here: https://imagemagick.org/script/download.php#windows
 
 ### MGE XE v0.15.0 or later
 Requires MGE XE v0.15 or later in order to capture the screenshots used for paintings.
-
 - MGE XE can be found here: https://www.nexusmods.com/morrowind/mods/41102
 
 ### Morrowind Script Extender
@@ -26,30 +21,26 @@ Ensure the latest MWSE is installed by running the `MWSE-Update.exe` file which 
 
 ### Skills Module
 Skills module is required for the painting/artistry skill.
-
 - Skills Module can be found here: https://www.nexusmods.com/morrowind/mods/46034
 
 ### The Crafting Framework
 The Crafting Framework is required in order to craft art supplies.
-
 - The Crafting Framework can be found here: https://www.nexusmods.com/morrowind/mods/51009
 
-### Ashfall (ALPHA release only)
-This dependency is only required during the alpha release, as currently the only way to get canvases and easels is to bushcraft them.
-
-- Ashfall can be found here: https://www.nexusmods.com/morrowind/mods/49057
 
 ## How to Play
 
-*These instructions are for the ALPHA release, and will be subject to change.*
+### Sketches
+To create a sketch you will need some paper or parchment, and some charcoal or a quill and ink well. These can all be purchased from selected painting supply merchants. If you have Ashfall installed, you can also get charcoal from destroyed campfires, and even craft your own paper using the paper mold.
 
-In order to start painting, you will need an easel and a canvas. Craft these in the Ashfall bushcrafting menu.
+To create a sketch, simply place down a **single piece** of paper and activate it. Select either ink or charcoal drawing to enter the drawing menu. This menu works the same as paintings, and is explained below
 
-When you've crafted your easel, place it down in front of the subject you want to paint. Activate the easel and use the menu to attach a canvas, then select "Draw/Paint" and select an art style. This will open the painting UI.
+### Paintings
+Paintings require a little more preparation. You will need a canvas to paint on, an easel to attach the canvas to, a paint brush, and either an oil palette or a watercolor palette. You'll need to fill the palette with paint before you can use it.
 
-Toggle between moving the camera and nagivating the menu using `right click`. use the `scroll wheel` to zoom in and out, and use the `brightness` and `contrast` sliders to adjust the image.
 
-Tips:
+
+#### Tips:
 - Paintings tend to look best when there is a strong contrast between the subject and the background.
 - For charcoal sketches, strong contrast will create a better effect
 - For ink sketches, turn up the brightness until only outlines remain
