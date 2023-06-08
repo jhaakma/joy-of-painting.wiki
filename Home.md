@@ -4,9 +4,10 @@ This mod allows you to create sketches and paintings which can be sold or displa
 ## Features
 
 ### Dynamic Paintings
+
 Sketches and paintings reflect the in-game scene, including any active shader effects. So mods like Skoomaesthesia and Weather Adjuster can be used to enhance or change the appearance of your paintings
 
-### My paintings look blobby!
+#### "My paintings look blobby!"
 The quality of your sketches and paintings are determined by your character's painting skill. At lower levels, the detail is low and they will appear blotchy. Practice your skill and level it up, and you'll see your paintings visually improve in quality!
 
 ## Requirements ##
