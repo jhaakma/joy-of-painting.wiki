@@ -98,3 +98,6 @@ Charcoal can be harvested from campfires that have burned through all their fuel
 
 ### Watercolor refills
 With Ashfall installed, you can refill watercolor palettes using different colored plants. You will need a red, blue and yellow plant, a mortar and pestle, and a container with at least 10 units of water to mix it with. 
+
+## High Resolution Paintings
+High res copies of your paintings are stored in `Data Files\Textures\jop\saved\`. There is a folder for each art style. By default, a max of 20 paintings per art style is saved. After 20, the oldest one is overwritten. This number can be increased or decreased in the MCM.
