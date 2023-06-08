@@ -45,12 +45,11 @@ You will need the following. All of these can be purchased from painting supply 
     - For the oil palette, you will need the "Oil Paints" item from a merchant
     - For the watercolour palette, you can buy red, blue and yellow pigment from a merchant
 
-Equip your palette and select "refill" to enter the refill menu (see [Refilling Palettes](https://github.com/jhaakma/joy-of-painting/wiki#refilling-palettes) section).
-
-1. Place the easel on the ground. 
+1. Equip your palette and select "refill" to enter the refill menu (see [Refilling Palettes](https://github.com/jhaakma/joy-of-painting/wiki#refilling-palettes) section).
+2. Place the easel on the ground. 
     - If using the travel easel, activate it and select "unpack", then activate again and select "open"
-2. Activate the easel and select "Attach canvas" to add a canvas from your inventory
-3. Activiate again, select "Paint", and choose your art style. 
+3. Activate the easel and select "Attach canvas" to add a canvas from your inventory
+4. Activiate again, select "Paint", and choose your art style. 
     - You must have the correct art supplies (palette, paint brush etc) either in your inventory or placed nearby
 
 ### Painting Menu
