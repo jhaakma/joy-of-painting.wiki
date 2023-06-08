@@ -71,3 +71,29 @@ Play around with the viewport and the edit menu options until you have an image 
     ```
       jop.skills.painting.value = 60
     ```
+
+## Refilling Palettes
+To refill a palette, equip the palette to enter the refill menu and select a refill option
+
+### Oil Paints
+Oil Paints can be purchased from any paint supply merchant. A single Oil Paints item can refill an oil palette 10 times. 
+
+### Watercolor
+Pigments can be purchased from any paint supply merchant. You will need a red, blue and yellow pigment to refill a palette. 
+
+## Ashfall Integration
+If Ashfall is installed, nearly every item from Joy of Painting can be bushcrafted. The exception is Oil Paints for refilling an oil palette, and the travel easel (although a bushcrafted easel is available).
+
+### Bushcraftable items
+- Easel - a rugged wooden easel that can be used to hold a canvas for painting
+- Canvas - Use resin, fabric and resin to create a wide or square canvas
+- Paint brush - crafted with wood and plant fibres
+- Palette - You can craft watercolor and oil palettes using wood
+- Paper Pulp - Use plant fibre and water to create paper pulp for use in the paper mold
+- Paper Mold - Used for drying paper pulp to craft paper to sketch with
+
+### Charcoal
+Charcoal can be harvested from campfires that have burned through all their fuel. You can use Ashfall charcoal for charcoal sketches.
+
+### Watercolor refills
+With Ashfall installed, you can refill watercolor palettes using different colored plants. You will need a red, blue and yellow plant, a mortar and pestle, and a container with at least 10 units of water to mix it with. 
