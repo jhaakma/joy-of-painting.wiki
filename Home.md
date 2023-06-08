@@ -45,7 +45,7 @@ You will need the following. All of these can be purchased from painting supply 
     - For the oil palette, you will need the "Oil Paints" item from a merchant
     - For the watercolour palette, you can buy red, blue and yellow pigment from a merchant
 
-Equip your palette and select "refill" to enter the refill menu (see [[#refilling-palettes]] section).
+Equip your palette and select "refill" to enter the refill menu (see [[Refilling Palettes | #refilling-palettes]] section).
 
 1. Place the easel on the ground. 
     - If using the travel easel, activate it and select "unpack", then activate again and select "open"
