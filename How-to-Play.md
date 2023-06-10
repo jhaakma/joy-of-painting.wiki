@@ -1,9 +1,9 @@
-### Sketches
+## Sketches
 To create a sketch you will need some paper or parchment, and some charcoal or a quill and ink well. These can all be purchased from selected painting supply merchants. If you have Ashfall installed, you can also get charcoal from destroyed campfires, and even craft your own paper using the paper mold.
 
 To create a sketch, simply place down a **single piece** of paper and activate it. Select either ink or charcoal drawing to enter the drawing menu. This menu works the same as paintings, and is explained below.
 
-### Paintings
+## Paintings
 You will need the following. All of these can be purchased from painting supply merchants:
   - An easel
   - A canvas
@@ -20,7 +20,7 @@ You will need the following. All of these can be purchased from painting supply 
 4. Activiate again, select "Paint", and choose your art style. 
     - You must have the correct art supplies (palette, paint brush etc) either in your inventory or placed nearby
 
-### Painting Menu
+## Painting Menu
 Once you have selected a drawing/painting style, the painting menu will appear. A viewport will display in the middle in the shape of the canvas, surrounded by a black border. The viewport shows the area of the scene that will be captured when you start painting. 
 
 This menu has two modes: **Look** and **Edit**. Switch between these mods by right clicking. 
@@ -31,7 +31,7 @@ This menu has two modes: **Look** and **Edit**. Switch between these mods by rig
 
 Play around with the viewport and the edit menu options until you have an image you are happy with. Then enter edit mode and click "Paint". Depending on your PC, there may be a few seconds delay while the image is processed. Then you will see the painting come to life on the canvas with animated brushstrokes. Once this is done you can take your masterpiece and sell it, or display it in a frame.
 
-#### Tips:
+### Tips:
 - Paintings tend to look best when there is a strong contrast between the subject and the background.
 - For charcoal sketches, strong contrast will create a better effect
 - For ink sketches, turn up the brightness until only outlines remain
