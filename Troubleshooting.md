@@ -14,3 +14,19 @@ If you have followed all these steps and are still having issues, do the followi
 3. Close the game and find the `MWSE.log` and, if you're experiencing crashes, the `MWSE_MiniDump.dmp` files.
 4. Create a new issue on the [Joy of Painting Issues page](https://github.com/jhaakma/joy-of-painting/issues)
 5. Describe your issue and upload your log and minidump (if applicable)
+
+
+## Common Issues
+
+### Image Magick installed but not recognised by Morrowind
+If for some reason Image Magick is not found by Morrowind even though it has been installed, try installing the standalone version on the [Downloads Page](https://www.nexusmods.com/morrowind/mods/53036?tab=files). Install the standalone version as you would a mod, either through a mod organiser or by extracting into your Morrowind install directory.
+
+### Game Crashes when you go to paint
+Make sure the game is not full screen (set Borderless Window in MGE XE settings).
+
+### Painting doesn't do anything
+- Make sure Morrowind is not installed in `\Program Files`
+- Make sure Image Magick is properly installed
+
+### No viewport or painting effects
+Make sure Shaders are enabled in MGE XE
