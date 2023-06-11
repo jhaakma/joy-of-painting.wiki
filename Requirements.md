@@ -3,12 +3,17 @@
 
 Windows locks down permissions on software installed in that folder and this causes issues with a number of mods and mod organisers, so it's good practice to avoid installing Morrowind there anyway, but for Joy of Painting this is an absolute must. Joy of Painting reads, edits and writes image files in your `Data Files/Textures` folder and can not do so if Morrowind is installed in `Program Files/`.
 
-## Windowed Or Borderless Fullscreen Mode
+## MGE XE Settings
+
+### Windowed or Borderless Fullscreen
 Users have reported issues when running Morrowind in full screen mode. Go to MGE XE settings and select the "Borderless Window" setting in the "Graphics" tab. 
+
+### MGE XE Shaders Enabled
+Do not disable MGE XE shaders or the painting mechanic will not work. 
 
 ## ImageMagick
 ImageMagick is an image editing tool, and it must be manually installed on your machine so it can be used by this mod.
-- Download and run the latest .exe from here: https://imagemagick.org/script/download.php#windows
+- The version of Image Magick known to work with Joy of Painting is available on the [Joy of Painting Downloads page](https://www.nexusmods.com/morrowind/mods/53036?tab=files) (as of writing, the supported version is v7.1.1-11).
 
 ## MGE XE v0.15.0 or later
 Requires MGE XE v0.15 or later in order to capture the screenshots used for paintings.
