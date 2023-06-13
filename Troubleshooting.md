@@ -21,12 +21,16 @@ If you have followed all these steps and are still having issues, do the followi
 ### Image Magick installed but not recognised by Morrowind
 If for some reason Image Magick is not found by Morrowind even though it has been installed, try installing the standalone version on the [Downloads Page](https://www.nexusmods.com/morrowind/mods/53036?tab=files). Install the standalone version as you would a mod, either through a mod organiser or by extracting into your Morrowind install directory.
 
-### Game Crashes when you go to paint
+### Morrowind crashes when you go to paint
 Make sure the game is not full screen (set Borderless Window in MGE XE settings).
+
+### Morrowind crashes on startup
+Install the standalone version of Image Magick available on [Nexus](https://www.nexusmods.com/morrowind/mods/53036/?tab=files) or change to borderless window mode in MGE XE. 
 
 ### Painting doesn't do anything
 - Make sure Morrowind is not installed in `\Program Files`
-- Make sure Image Magick is properly installed
+- Make sure Image Magick is properly installed (use the [standalone version](https://www.nexusmods.com/morrowind/mods/53036/?tab=files))
+- Make sure all other dependencies (Skills Module, Crafting Framework, MGE XE, MWSE) are installed and up-to-date
 
 ### No viewport or painting effects
-Make sure Shaders are enabled in MGE XE
+Make sure Shaders are enabled in MGE XE.
