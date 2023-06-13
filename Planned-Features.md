@@ -7,4 +7,3 @@
   - Fog color default to white
   - Replace white with transparent
 - Burn canvas tex over painting for texture
-- Remove installed Image Magick check, require standalone version
