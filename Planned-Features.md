@@ -1,0 +1,9 @@
+- Scale experience by level (to match vanilla skills, later put this directly into Skills Module)
+- Use subject capture to determine "novelty" of painting, use that for value and experience calculations
+- Move detail blur effect into shaders
+- Balance value of paint refills
+- Add a low-budget purchaseable easel
+- Add distance-based transparency to watercolor paintings
+  - Fog color default to white
+  - Replace white with transparent
+- Burn canvas tex over painting for texture
