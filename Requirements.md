@@ -1,10 +1,8 @@
-## Morrowind Install Location
-❗❗❗❗**MORROWIND MUST BE INSTALLED OUTSIDE OF PROGRAM FILES**❗❗❗❗
+## Morrowind Must be Installed Outside of `/Program Files`
 
-Windows locks down permissions on software installed in that folder and this causes issues with a number of mods and mod organisers, so it's good practice to avoid installing Morrowind there anyway, but for Joy of Painting this is an absolute must. Joy of Painting reads, edits and writes image files in your `Data Files/Textures` folder and can not do so if Morrowind is installed in `Program Files/`.
+Windows locks down permissions on software installed in that folder and this causes issues with a number of mods and mod organisers, so it's good practice to avoid installing Morrowind there anyway, but for Joy of Painting this is an absolute must. Joy of Painting reads, edits and writes image files in your `Data Files/Textures` folder and can not do so if Morrowind is installed in `/Program Files`.
 
-## Valid Mod Installer (i.e Not Vortex)
-
+## Do not install using Vortex
 Any mod installer that actually supports Morrowind can be used to install Joy of Painting. This **does not include Vortex**. Vortex causes issues with  many mods, not just Joy of Painting. But it will definitely break Joy of Painting. Use Mod Organiser 2 or Wrye Mash instead. 
 
 ## MGE XE Settings
