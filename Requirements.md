@@ -15,11 +15,8 @@ Do not disable MGE XE shaders or the painting mechanic will not work.
 
 ## ImageMagick
 ImageMagick is an image editing tool, and it must be manually installed on your machine so it can be used by this mod.
-- The version of Image Magick known to work with Joy of Painting is available on the [Joy of Painting Downloads page](https://www.nexusmods.com/morrowind/mods/53036?tab=files) (as of writing, the supported version is v7.1.1-11).
 
-There are two versions available: installer and standalone. The installer is a smaller download and contains an exe which will install Image Magick and add it to the path. 
-
-The standalone version installs like you would a mod, i.e. use a mod manager or extract into your Morrowind directory. This is a larger download but is less likely to cause issues with Windows permissions and doesn't need to be made available on the Path environment variable. 
+The Nexus page includes a standalone version of Image Magick. Use a mod manager or extract into your Morrowind directory.
 
 ## MGE XE v0.15.0 or later
 Requires MGE XE v0.15 or later in order to capture the screenshots used for paintings.
