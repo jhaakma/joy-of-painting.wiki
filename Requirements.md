@@ -7,16 +7,8 @@ Any mod installer that actually supports Morrowind can be used to install Joy of
 
 ### MGE XE Settings
 
-#### Windowed or Borderless Fullscreen
-Users have reported issues when running Morrowind in full screen mode. Go to MGE XE settings and select the "Borderless Window" setting in the "Graphics" tab. 
-
 #### MGE XE Shaders Enabled
 Do not disable MGE XE shaders or the painting mechanic will not work. 
-
-### ImageMagick
-ImageMagick is an image editing tool, and it must be manually installed on your machine so it can be used by this mod.
-
-The Nexus page includes a standalone version of Image Magick. Use a mod manager or extract into your Morrowind directory.
 
 ### MGE XE v0.15.0 or later
 Requires MGE XE v0.15 or later in order to capture the screenshots used for paintings.
