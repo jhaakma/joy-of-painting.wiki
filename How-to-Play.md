@@ -50,6 +50,12 @@ Oil Paints can be purchased from any paint supply merchant. A single Oil Paints 
 ### Watercolor
 Pigments can be purchased from any paint supply merchant. You will need a red, blue and yellow pigment to refill a palette. 
 
+## Painting Skill
+
+Your player's painting skill determines the following:
+- Value of the painting
+- Visible quality - at lower painting skill, paintings are visibly less detailed, and outlines are less accurate.
+
 ## Ashfall Integration
 If Ashfall is installed, nearly every item from Joy of Painting can be bushcrafted. The exception is Oil Paints for refilling an oil palette, and the travel easel (although a bushcrafted easel is available).
 
